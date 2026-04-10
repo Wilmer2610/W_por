@@ -421,7 +421,7 @@ const Projects = () => {
     { title: "Nexus Store", desc: "Plataforma de e-commerce futurista con pagos integrados.", tags: ["Next.js", "Stripe", "Prisma"], demo: "https://example.com", repo: "https://github.com" },
     { title: "Vibe Analytics", desc: "Dashboard de datos en tiempo real con visualizaciones 3D.", tags: ["Three.js", "D3.js", "Firebase"], demo: "https://example.com", repo: "https://github.com" },
     { title: "Echo AI", desc: "SaaS de procesamiento de lenguaje natural avanzado.", tags: ["Python", "React", "Tailwind"], demo: "https://example.com", repo: "https://github.com" },
-    { title: "Nova App", desc: "Aplicación móvil para gestión de finanzas descentralizadas.", tags: ["React Native", "Web3", "Solidity"], demo: "https://example.com", repo: "https://github.com" }
+    { title: "UnityAccess", desc: "Sistema de control de acceso avanzado. Gestiona usuarios, accesos mediante QR y monitorea la actividad en tiempo real.", tags: ["React", "Node.js", "MySQL", "Tailwind"], demo: "https://unityaccess.online/appi/", repo: "https://github.com/Wilmer2610/UnityAccess2.0.git" }
   ];
 
   return (
